@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.idea/
+solution.py
+task-info.yaml
+task-remote-info.yaml
+task.md
+venv/
